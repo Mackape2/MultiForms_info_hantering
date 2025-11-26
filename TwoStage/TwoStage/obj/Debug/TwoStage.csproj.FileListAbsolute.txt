@@ -1,0 +1,13 @@
+C:\Users\max84\source\repos\TwoStage\TwoStage\bin\Debug\TwoStage.exe.config
+C:\Users\max84\source\repos\TwoStage\TwoStage\bin\Debug\TwoStage.exe
+C:\Users\max84\source\repos\TwoStage\TwoStage\bin\Debug\TwoStage.pdb
+C:\Users\max84\source\repos\TwoStage\TwoStage\obj\Debug\TwoStage.csproj.AssemblyReference.cache
+C:\Users\max84\source\repos\TwoStage\TwoStage\obj\Debug\TwoStage.csproj.SuggestedBindingRedirects.cache
+C:\Users\max84\source\repos\TwoStage\TwoStage\obj\Debug\TwoStage.Properties.Resources.resources
+C:\Users\max84\source\repos\TwoStage\TwoStage\obj\Debug\TwoStage.csproj.GenerateResource.cache
+C:\Users\max84\source\repos\TwoStage\TwoStage\obj\Debug\TwoStage.csproj.CoreCompileInputs.cache
+C:\Users\max84\source\repos\TwoStage\TwoStage\obj\Debug\TwoStage.exe
+C:\Users\max84\source\repos\TwoStage\TwoStage\obj\Debug\TwoStage.pdb
+C:\Users\max84\source\repos\TwoStage\TwoStage\obj\Debug\TwoStage.ChildForm.resources
+C:\Users\max84\source\repos\TwoStage\TwoStage\obj\Debug\TwoStage.MainForm.resources
+C:\Users\max84\source\repos\TwoStage\TwoStage\obj\Debug\TwoStage.LinkedForm.resources
